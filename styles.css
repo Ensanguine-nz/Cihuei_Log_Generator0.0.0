@@ -1,0 +1,67 @@
+/* 花蓮聖地慈惠堂總堂 風格設定 */
+body {
+    font-family: '微軟正黑體', Arial, sans-serif;
+    background-color: #f5f5dc; /* 米黃色底 */
+    /* 使用一個線上圖片作為背景，請替換成您自己的慈惠堂圖片連結 */
+    background-image: url('https://i.imgur.com/example-temple-bg.jpg'); /* 請替換為真實圖片URL */
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: #333;
+    padding: 20px;
+}
+
+#app {
+    max-width: 900px;
+    margin: 0 auto;
+    background-color: rgba(255, 255, 255, 0.9); /* 半透明白色背景 */
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+    border: 3px solid #b8860b; /* 門框金色邊界 */
+}
+
+/* 標題和按鈕的廟宇配色 */
+.temple-header h1 {
+    color: #8b0000; /* 深紅色 */
+    text-align: center;
+    margin-bottom: 5px;
+}
+
+.input-group button, .export-button {
+    background-color: #8b0000; /* 深紅色按鈕 */
+    color: #ffd700; /* 金色文字 */
+    border: 1px solid #ffd700;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.input-group button:hover, .export-button:hover {
+    background-color: #a52a2a;
+}
+
+/* 表格樣式 */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+th, td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: left;
+}
+th {
+    background-color: #f0e68c; /* 淺金色標頭 */
+    color: #333;
+}
+
+/* 其他輸入框樣式 */
+input[type="text"], input[type="time"] {
+    padding: 8px;
+    margin-right: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
