@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <title>花蓮聖地慈惠堂總堂 - 工作日誌</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="app">
+        <header class="temple-header">
+            <h1>⛩️ 慈惠堂總堂 工作日誌 ⛩️</h1>
+            <p id="currentDateTime"></p>
+        </header>
+
+        <section class="log-entry-section">
+            <h2>🖋️ 今日功課紀錄</h2>
+            <div class="input-group">
+                <input type="text" id="projectInput" placeholder="請輸入項目名稱 (例如：繕寫經文、殿前清潔)" required>
+                <input type="time" id="startTimeInput" value="09:00">
+                <input type="time" id="endTimeInput" value="11:30">
+                <button onclick="addLogEntry()">加入紀錄</button>
+            </div>
+        </section>
+
+        <section class="log-output-section">
+            <h2>📜 待匯出日誌</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>項目</th>
+                        <th>開始時間</th>
+                        <th>完成時間</th>
+                        <th>勾核</th>
+                    </tr>
+                </thead>
+                <tbody id="logTableBody">
+                    </tbody>
+            </table>
+            <button class="export-button" onclick="exportLog()">✅ 匯出日誌檔案</button>
+        </section>
+
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
